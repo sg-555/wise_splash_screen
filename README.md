@@ -10,4 +10,4 @@ Colors and images were obtained from the [Wise App][wise-app] and [Wise Design W
 
 [flutter]: https://flutter.dev
 [wise-app]: https://apps.apple.com/us/app/wise-international-transfers/id612261027
-[wise-design]: https://wise.design
+[wise-design]: https://wise.design 
